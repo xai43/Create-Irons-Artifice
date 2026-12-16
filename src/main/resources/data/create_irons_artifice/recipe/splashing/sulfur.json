@@ -1,0 +1,18 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "minecraft:coal"
+    }
+  ],
+  "results": [
+    {
+      "chance": 1.0,
+      "id": "create_irons_artifice:sulfur"
+    },
+    {
+      "chance": 0.25,
+      "id": "create_irons_artifice:sulfur"
+    }
+  ]
+}
